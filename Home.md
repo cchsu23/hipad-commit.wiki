@@ -16,11 +16,16 @@ Now , use  "git hipad-commit" instead of "git commit"
 [Project][Branch][Component][BugID(optional)] Summary
 
 Why:
+
 How:
+
 Verify steps: N/A
+
 Possible effects:
 
 
+
 Add project to project.list for Project  field
+
 Add feature to feature.list for Component field 
 ........ 
