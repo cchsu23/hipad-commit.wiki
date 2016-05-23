@@ -11,7 +11,7 @@
 Now , use  "git hipad-commit" instead of "git commit"
 
 
-# .gittemplate   This is origial version
+# .gittemplate   This is original version
 
 [Project][Branch][Component][BugID(optional)] Summary
 
