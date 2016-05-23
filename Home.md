@@ -5,4 +5,4 @@
 2.git config --global alias.hipad-commit '!~/.hipad-commit/hipad-commit.sh && git commit'
 
 
-Now , use  git hipad-commit instead of git commit
+Now , use  "git hipad-commit" instead of "git commit"
