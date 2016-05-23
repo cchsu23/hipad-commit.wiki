@@ -12,6 +12,7 @@ Now , use  "git hipad-commit" instead of "git commit"
 
 
 # .gittemplate   This is origial version
+
 [Project][Branch][Component][BugID(optional)] Summary
 
 Why:
@@ -20,6 +21,6 @@ Verify steps: N/A
 Possible effects:
 
 
-# Add project to project.list for Project  field
-# Add feature to feature.list for Component field 
+Add project to project.list for Project  field
+Add feature to feature.list for Component field 
 ........ 
