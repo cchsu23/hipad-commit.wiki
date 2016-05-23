@@ -1,6 +1,4 @@
-Welcome to the hipad-commit wiki!
-
-Prerequisite:
+# Prerequisite:
 1.sudo apt-get install dialog
 2.git config --global alias.hipad-commit '!~/.hipad-commit/hipad-commit.sh && git commit'
 
