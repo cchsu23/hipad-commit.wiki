@@ -5,11 +5,11 @@
 2. git clone https://github.com/cchsu23/hipad-commit.git ~/.hipad-commit
 
 
-3. git config --global alias.hipad-commit '!~/.hipad-commit/hipad-commit.sh && git commit'
+3. git config --global core.editor "~/.hipad-commit/hipad-commit.sh && nano"
 
 
-Now , use  "git hipad-commit" instead of "git commit"
-
+Now , test a. $git commit       
+           b.$git commit --amend
 
 # .gittemplate   This is original version
 
@@ -27,8 +27,12 @@ Possible effects:
 
 
 # Configuration
-Add project to project.list for Project  field
+Add project to project.list for 1st field
 
-Add feature to feature.list for Component field 
+Add team to team.list for 2nd field
+
+Add team to feature.list for 3rd field
+
+Add team to subfeature.list for 4th field
 
 ........ 
