@@ -31,8 +31,8 @@ Add project to project.list for 1st field
 
 Add team to team.list for 2nd field
 
-Add team to feature.list for 3rd field
+Add feature to feature.list for 3rd field
 
-Add team to subfeature.list for 4th field
+Add subfeature to subfeature.list for 4th field
 
 ........ 
