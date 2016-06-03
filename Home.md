@@ -9,8 +9,11 @@
 
 
 Now , test 
+`
 a. $git commit       
 b. $git commit --amend
+`
+
 
 # .gittemplate   This is original version
 
