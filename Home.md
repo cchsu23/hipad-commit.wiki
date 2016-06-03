@@ -8,8 +8,9 @@
 3. git config --global core.editor "~/.hipad-commit/hipad-commit.sh && nano"
 
 
-Now , test a. $git commit       
-              b.$git commit --amend
+Now , test 
+a. $git commit       
+b. $git commit --amend
 
 # .gittemplate   This is original version
 
