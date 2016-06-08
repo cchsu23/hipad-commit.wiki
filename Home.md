@@ -30,13 +30,16 @@ Possible effects:
 
 
 
-# Configuration
+# Configuration feature list: https://goo.gl/TqL3Qt
+
 Add project to project.list for 1st field
 
 Add team to team.list for 2nd field
 
-Add feature to feature.list for 3rd field
+Add customer to customer.list for 3rd field
 
-Add subfeature to subfeature.list for 4th field
+Add feature to feature/$team/$customer.list for 4th field
+
+Input BugId #xxxxxx for 5th field
 
 ........ 
