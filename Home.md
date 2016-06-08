@@ -25,7 +25,9 @@ Verify steps: N/A
 Possible effects:
 
 
-# Configuration feature list: https://goo.gl/TqL3Qt
+# Configuration 
+
+feature list: https://goo.gl/TqL3Qt
 
 Add project to project.list for 1st field
 
