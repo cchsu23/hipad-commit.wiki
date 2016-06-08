@@ -17,17 +17,12 @@ b. $git commit --amend
 
 # .gittemplate   This is original version
 
-[Project][Branch][Component][BugID(optional)] Summary
+[Project][Team][Customer][Feature][BugID] Summary
 
 Why:
-
 How:
-
 Verify steps: N/A
-
 Possible effects:
-
-
 
 
 # Configuration feature list: https://goo.gl/TqL3Qt
