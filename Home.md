@@ -1,6 +1,6 @@
 # Prerequisite:
 
-1. sudo apt-get install dialog
+1. sudo apt-get install dialog wget
 
 2. git clone https://github.com/cchsu23/hipad-commit.git ~/.hipad-commit
 
@@ -17,7 +17,7 @@ b. $git commit --amend
 
 # .gittemplate   This is original version
 
-[Project][Team][Customer][Feature][BugID] Summary
+[Project][Customer][Category][Feature][BugID] Summary
 
 Why:
 How:
@@ -31,11 +31,11 @@ feature list: https://goo.gl/TqL3Qt
 
 Add project to project.list for 1st field
 
-Add team to team.list for 2nd field
+Add customer to customer.list for 2nd field
 
-Add customer to customer.list for 3rd field
+Add category to category.list for 3rd field
 
-Add feature to feature/$team/$customer.list for 4th field
+Add feature to feature.list for 4th field
 
 Input BugId #xxxxxx for 5th field
 
