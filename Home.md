@@ -1,6 +1,6 @@
 # Prerequisite:
 
-1. sudo apt-get install dialog wget
+1. sudo apt-get install dialog wget dos2unix
 
 2. git clone https://github.com/cchsu23/hipad-commit.git ~/.hipad-commit
 
