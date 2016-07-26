@@ -10,8 +10,4 @@ git hipad-git-log
 `
 
 #UI
-![Hipad Git Log](https://drive.google.com/file/d/0B5nSg8T3-ih1VlNFaXhVNHlOLTg/view?usp=sharing)
-
-![111](https://drive.google.com/file/d/0B5nSg8T3-ih1VlNFaXhVNHlOLTg/view?usp=sharing)
-
-![alt tag](https://raw.githubusercontent.com/username/projectname/branch/path/to/img.png)
+![Hipad Git Log](https://github.com/cchsu23/image/blob/master/hipad_gitlog.PNG)
