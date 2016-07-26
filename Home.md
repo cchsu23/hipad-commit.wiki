@@ -58,3 +58,16 @@ Input BugId #xxxxxx for 5th field
 `
 cd ~/.hipad-commit && git pull
 `
+
+
+
+#============Hipad Git Log==================
+#Prerequisite:
+`
+git config --global alias.hipad-git-log '!~/.hipad-commit/hipad-git-log.sh'
+`
+
+Now , test 
+`
+git hipad-git-log
+`
