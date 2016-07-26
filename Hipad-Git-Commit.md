@@ -6,12 +6,7 @@
 
 Now , test 
 
-`
-
-a. $git commit
-      
-b. $git commit --amend
-`
+`$git commit`  `$git commit --amend`
 
 PS: 
 If you get error message as below to install dos2unix, 
