@@ -1,7 +1,8 @@
 #Prerequisite:
 `
-git config --global alias.hipad-git-log '!~/.hipad-commit/hipad-git-log.sh'
+$git config --global alias.hipad-git-log '!~/.hipad-commit/hipad-git-log.sh'
 `
+
 Now , test 
 
 `
