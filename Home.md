@@ -5,6 +5,7 @@
 3. $git config --global core.editor "~/.hipad-commit/hipad-commit.sh && nano"
 
 Now , test 
+
 `
 a. $git commit
        
@@ -72,3 +73,5 @@ Now , test
 `
 git hipad-git-log
 `
+
+#UI
