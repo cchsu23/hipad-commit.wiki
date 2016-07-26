@@ -76,4 +76,4 @@ git hipad-git-log
 `
 
 #UI
-![Hipad Git Log](https://drive.google.com/drive/folders/0B5nSg8T3-ih1T3NLWTJFUTBaTUU)
+![Hipad Git Log](https://drive.google.com/file/d/0B5nSg8T3-ih1VlNFaXhVNHlOLTg/view?usp=sharing)
