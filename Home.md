@@ -1,12 +1,13 @@
 # Prerequisite:
 
-1. sudo apt-get install dialog wget dos2unix
-2. git clone https://github.com/cchsu23/hipad-commit.git ~/.hipad-commit
-3. git config --global core.editor "~/.hipad-commit/hipad-commit.sh && nano"
+1. $sudo apt-get install dialog wget dos2unix
+2. $git clone https://github.com/cchsu23/hipad-commit.git ~/.hipad-commit
+3. $git config --global core.editor "~/.hipad-commit/hipad-commit.sh && nano"
 
 Now , test 
 `
-a. $git commit       
+a. $git commit
+       
 b. $git commit --amend
 `
 
@@ -66,8 +67,8 @@ cd ~/.hipad-commit && git pull
 `
 git config --global alias.hipad-git-log '!~/.hipad-commit/hipad-git-log.sh'
 `
-
 Now , test 
+
 `
 git hipad-git-log
 `
