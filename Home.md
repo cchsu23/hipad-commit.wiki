@@ -1,13 +1,8 @@
 # Prerequisite:
 
 1. sudo apt-get install dialog wget dos2unix
-
 2. git clone https://github.com/cchsu23/hipad-commit.git ~/.hipad-commit
-
-
 3. git config --global core.editor "~/.hipad-commit/hipad-commit.sh && nano"
-
-
 Now , test 
 `
 a. $git commit       
