@@ -7,8 +7,9 @@
 Now , test 
 
 `
+
 a. $git commit
-       
+      
 b. $git commit --amend
 `
 
@@ -63,7 +64,7 @@ cd ~/.hipad-commit && git pull
 
 
 
-#============Hipad Git Log==================
+#Hipad Git Log
 #Prerequisite:
 `
 git config --global alias.hipad-git-log '!~/.hipad-commit/hipad-git-log.sh'
@@ -75,3 +76,4 @@ git hipad-git-log
 `
 
 #UI
+![Hipad Git Log](https://drive.google.com/drive/folders/0B5nSg8T3-ih1T3NLWTJFUTBaTUU)
