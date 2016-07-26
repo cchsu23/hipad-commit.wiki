@@ -13,7 +13,8 @@ Now , test
 a. $git commit       
 b. $git commit --amend
 `
-PS1: 
+
+PS: 
 If you get error message as below to install dos2unix, 
 you can apply the command "sudo apt-get install git" and try to install dos2unix again.
 
