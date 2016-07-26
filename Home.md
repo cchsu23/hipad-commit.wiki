@@ -13,6 +13,21 @@ Now , test
 a. $git commit       
 b. $git commit --amend
 `
+PS1: 
+If you get error message as below to install dos2unix, 
+you can apply the command "sudo apt-get install git" and try to install dos2unix again.
+
+Reading package lists... Done
+Building dependency tree       
+Reading state information... Done
+You might want to run 'apt-get -f install' to correct these:
+The following packages have unmet dependencies:
+ git : Depends: git-man (< 1:1.7.9.5-.) but 1:1.9.1-1 is to be installed
+ git-gui : Depends: git (> 1:1.9.1)
+ git-svn : Depends: git (> 1:1.9.1)
+           Breaks: git (< 1:1.8.3~rc1-1.)
+ gitk : Depends: git (> 1:1.9.1)
+E: Unmet dependencies. Try 'apt-get -f install' with no packages (or specify a solution).
 
 
 # .gittemplate   This is original version
