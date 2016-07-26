@@ -3,9 +3,7 @@
 1. $sudo apt-get install dialog wget dos2unix
 2. $git clone https://github.com/cchsu23/hipad-commit.git ~/.hipad-commit
 3. $git config --global core.editor "~/.hipad-commit/hipad-commit.sh && nano"
-
 Now , test 
-
 `$git commit`            `$git commit --amend`
 
 PS: 
@@ -30,9 +28,13 @@ E: Unmet dependencies. Try 'apt-get -f install' with no packages (or specify a s
 [Project][Customer][Category][Feature][BugID] Summary
 
 Why:
+
 How:
+
 Verify steps: N/A
+
 Possible effects:
+
 
 
 # Configuration 
