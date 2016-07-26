@@ -56,3 +56,9 @@ Add feature to feature.list for 4th field
 Input BugId #xxxxxx for 5th field
 
 ........ 
+
+# Update Hipad Commit Project
+
+`
+cd ~/.hipad-commit && git pull
+`
