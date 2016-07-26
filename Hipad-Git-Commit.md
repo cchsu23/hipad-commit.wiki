@@ -27,8 +27,7 @@ E: Unmet dependencies. Try 'apt-get -f install' with no packages (or specify a s
 
 [Project][Customer][Category][Feature][BugID] Summary
 
-Why:
-
+Why: 
 How:
 
 Verify steps: N/A
