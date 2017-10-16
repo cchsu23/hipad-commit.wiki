@@ -1,8 +1,10 @@
 # Prerequisite:
 
-1. $sudo apt-get install dialog wget dos2unix
+1. $sudo apt-get install dialog wget dos2unix gnumeric
 2. $git clone https://github.com/cchsu23/hipad-commit.git ~/.hipad-commit
-3. $git config --global core.editor "~/.hipad-commit/hipad-commit.sh && nano"
+3. git config --global core.editor "~/.hipad-commit/hipad-commit.sh && nano"
+or VIM
+3. git config --global core.editor "~/.hipad-commit/hipad-commit.sh && vim"
 
 Now , test 
 `$git commit`            `$git commit --amend`
@@ -24,21 +26,25 @@ The following packages have unmet dependencies:
 E: Unmet dependencies. Try 'apt-get -f install' with no packages (or specify a solution).
 
 
+#. Update Hipad Commit Project
+cd ~/.hipad-commit && git pull
+
+
 # .gittemplate   This is original version
+
+BugID [以後多的bugid，用 "-"  號 minus串聯]  ,  Summary  (以後別出現 "["   " ]"    ","   這三個關鍵字 )
 
 [Project][Customer][Category][Feature][BugID] Summary
 
 Why:
-
 How:
-
 Verify steps: N/A
-
 Possible effects:
 
 # Configuration 
 
-feature list: https://goo.gl/TqL3Qt
+feature list: google "link":https://goo.gl/TqL3Qt yiqixie "link":https://yiqixie.com/s/home/fcAB2o1EdPAWp8YnYvqTcfECp
+每次更新過feature list後，請務必在 sync google/yiqixie 的dialog 選擇 YES
 
 Add project to project.list for 1st field
 
