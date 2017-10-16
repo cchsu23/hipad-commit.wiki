@@ -46,8 +46,10 @@ Possible effects:
 
 # Configuration 
 
-feature list: google "link":https://goo.gl/TqL3Qt 
+feature list: google "link":https://goo.gl/TqL3Qt
+
 yiqixie "link":https://yiqixie.com/s/home/fcAB2o1EdPAWp8YnYvqTcfECp
+
 每次更新過feature list後，請務必在 sync google/yiqixie 的dialog 選擇 YES
 
 Add project to project.list for 1st field
