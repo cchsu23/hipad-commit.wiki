@@ -9,6 +9,10 @@ or VIM
 Now , test 
 `$git commit`            `$git commit --amend`
 
+Restore git commit setting:
+$git config --global core.editor nano
+$git config --global commit.template ~/gittemplate
+
 PS: 
 If you get error message as below to install dos2unix, 
 you can apply the command "sudo apt-get install git" and try to install dos2unix again.
